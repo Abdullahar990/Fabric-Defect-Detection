@@ -2,7 +2,7 @@
 
 YOLOv8n fine-tuned for 100 epochs at 640 px to find holes, knots and stains in fabric.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ![Saved output of the notebook](output.png)
 
